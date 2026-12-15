@@ -1,7 +1,7 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-SK6812MINI-E,1,Ali Express,$3.16,$3.16,https://www.aliexpress.com/item/1005005340818659.html
+SK6812MINI-E,1,LCSC,$3.16,$3.16,https://www.lcsc.com/product-detail/C5149201.html
 Kailh Choc switch,1,Ali Express,$5.03,$5.03,https://www.aliexpress.com/item/1005006068060256.html
-RotaryEncoder_Switch_MP,1,Ali Express,$1.09,$1.09,https://www.aliexpress.com/item/4000832654258.html
+RotaryEncoder_Switch_MP,1,LCSC,$1.09,$1.09,https://www.lcsc.com/product-detail/C202365.html
 Waveshare ESP32-S3-ZERO,1,Ali Express,$6.98,$6.98,https://www.aliexpress.com/item/1005009331821559.html
 "PCB (2-layer, 1.6mm, 90.6 x 86.6 mm)",5,JLCPCB,$0.80,$4.00,https://cart.jlcpcb.com/quote
 Estimated total shipping,1,,,$16.60,
