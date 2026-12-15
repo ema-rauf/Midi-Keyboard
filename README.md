@@ -30,8 +30,8 @@ I wanted to learn PCB design from start to finish: drawing a schematic, making a
 |---|---|---|---|---|
 | U1 | [Waveshare ESP32-S3-Zero](https://www.aliexpress.com/item/1005009331821559.html) | 1 | 6.98 | 6.98 |
 | SW1-SW3 | [Kailh Choc low-profile switch, pack of 10 (3 used)](https://www.aliexpress.com/item/1005006068060256.html) | 1 | 5.03 | 5.03 |
-| SW4 | [EC11 rotary encoder, 20 mm shaft, with switch](https://www.lcsc.com/product-detail/C202365.html) | 1 | 1.09 | 1.09 |
-| D1-D3 | [SK6812MINI-E RGB LED, pack (3 used)](https://www.lcsc.com/product-detail/C5149201.html) | 1 | 3.16 | 3.16 |
+| SW4 | [EC11 rotary encoder, 20 mm shaft, with switch](https://www.aliexpress.com/item/1005006136446310.html) | 1 | 1.09 | 1.09 |
+| D1-D3 | [SK6812MINI-E RGB LED, pack (3 used)](https://www.aliexpress.com/item/1005005248164351.html) | 1 | 3.16 | 3.16 |
 | PCB | [2-layer 1.6 mm FR-4 PCB, 90.6 x 86.6 mm, JLCPCB (5 pcs)](https://cart.jlcpcb.com/quote) | 5 | 0.80 | 4.00 |
 | | **Total (before shipping)** | | | **20.26** |
 
