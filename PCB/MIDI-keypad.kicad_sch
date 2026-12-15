@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "de91a0bf-a09b-4da4-be79-7c5ba89d2052")
 	(paper "A4")
+	(title_block
+		(title "Midi Keyboard")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x07_Pin"
 			(pin_names

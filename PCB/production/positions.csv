@@ -1,10 +1,10 @@
-﻿Designator,Mid X,Mid Y,Rotation,Layer
-D1,105.4,-85.4,0.0,bottom
-D2,123.8,-85.4,0.0,bottom
-D3,141.2,-85.2,0.0,bottom
-J1,97.6,-107.4,0.0,top
-SW1,107.3,-71.91035,0.0,top
-SW2,127.5,-72.11035,0.0,top
-SW3,147.0,-72.71035,0.0,top
-SW4,107.85,-49.2,0.0,top
-U1,143.5375,-47.6,0.0,top
+Ref,Val,Package,PosX,PosY,Rot,Side
+"D1","SK6812MINI-E","LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount",123.975000,-85.200000,180.000000,bottom
+"D2","SK6812MINI-E","LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount",142.375000,-85.200000,180.000000,bottom
+"D3","SK6812MINI-E","LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount",159.775000,-85.000000,180.000000,bottom
+"J1","Conn_01x07_Pin","Capacitive Keys",99.000000,-108.500000,0.000000,top
+"SW1","SW_Push","Kailh Choc Low-Profile Switches",107.000000,-46.700000,0.000000,top
+"SW2","SW_Push","Kailh Choc Low-Profile Switches",106.500000,-65.500000,0.000000,top
+"SW3","SW_Push","Kailh Choc Low-Profile Switches",106.280000,-83.700000,0.000000,top
+"SW4","RotaryEncoder_Switch_MP","RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",149.500000,-68.000000,0.000000,top
+"U1","Waveshare ESP32-S3-ZERO","Waveshare ESP32-S3-Zero",130.880000,-47.620000,0.000000,top
